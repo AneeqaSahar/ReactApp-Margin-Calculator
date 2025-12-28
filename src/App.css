@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  background: #F3F6FA;
+}
+.calc-container label {
+  color: #232F3E;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.3rem;
+  text-align: left;
+}
+.calc-container input, .calc-container select {
+  margin-bottom: 10px;
+  width: 100%;
+  font-size: 1.04rem;
+  box-sizing: border-box;
+}
+.calc-container .form-row {
+  margin-bottom: 1.11rem;
+}
+.fba-flex-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto 0 auto;
+}
+.fba-output-panel {
+  transition: background 0.18s;
+}
+@media (max-width: 900px) {
+  .fba-flex-wrap {
+    flex-direction: column;
+    gap: 1.3rem;
+    align-items: stretch;
+  }
+  .fba-calc-form-panel, .fba-output-panel {
+    max-width: 100%;
+    min-width: 0;
+    margin: auto;
+  }
+}
